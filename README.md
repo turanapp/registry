@@ -1,0 +1,29 @@
+# Turan Official Plugin Registry
+
+Curated metadata for Turan's Discover screen. This repository does not host plugin binaries or execute plugins. Packages come from public GitHub Releases using the `turan-release.json` format documented in the Turan plugin guide.
+
+## Publish
+
+The repository is [`turanapp/registry`](https://github.com/turanapp/registry), with `main` as its default branch. Enable GitHub Pages with **GitHub Actions** as its source. The included workflow validates the catalog and publishes only `registry.json` on main pushes or manual dispatch.
+
+The app's configured endpoint is **https://turanapp.github.io/registry/registry.json**. If the repository or Pages domain changes, update Turan's `src/plugin_install.rs::REGISTRY_URL` before distributing the app. The included Pages workflow publishes that endpoint; its latest successful deployment is visible in GitHub Actions.
+
+## Add or release an official plugin
+
+1. Review the publisher, native executable, manifest, declared access and supported Mac architectures. A listing is a curation decision, not an OS sandbox.
+2. Set `id`, `name`, `description` and a canonical HTTPS GitHub repository URL in `registry.json`.
+3. Publish a stable SemVer tag with `turan-release.json` and the architecture ZIP assets. The metadata's manifest ID must match this catalog entry. Release metadata includes package size and SHA-256 for every target.
+4. Set `available` to `true` after verifying that the repository and compatible release assets exist. A false entry is visible as “Not released yet” and cannot be installed from Discover.
+5. Run `python3 scripts/validate.py` and submit the catalog change for review.
+
+DeepSeek is distributed from [`turanapp/deepseek-plugin`](https://github.com/turanapp/deepseek-plugin). Keep its entry unavailable until a compatible release and its assets are published; enable it only after verifying the downloaded metadata and package. Package URLs and checksums are resolved from the actual release, not invented in the registry.
+
+Third-party plugins do not need a registry entry. Users add their repository URL directly in Turan and explicitly review installation and updates. The application checks stable releases every six hours while running and on manual request; it does not install updates automatically.
+
+## Validation
+
+```sh
+python3 scripts/validate.py
+```
+
+Checks are local, require only Python 3, and make no network requests. MIT licensed; see LICENSE.

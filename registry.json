@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "plugins": [
+    {
+      "id": "turan.deepseek",
+      "name": "DeepSeek",
+      "description": "Chat with DeepSeek and translate text using your own API key.",
+      "repository": "https://github.com/turanapp/deepseek-plugin",
+      "available": false
+    }
+  ]
+}
