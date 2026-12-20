@@ -16,7 +16,7 @@ The app's configured endpoint is **https://turanapp.github.io/registry/registry.
 4. Set `available` to `true` after verifying that the repository and compatible release assets exist. A false entry is visible as “Not released yet” and cannot be installed from Discover.
 5. Run `python3 scripts/validate.py` and submit the catalog change for review.
 
-DeepSeek is distributed from [`turanapp/deepseek-plugin`](https://github.com/turanapp/deepseek-plugin). Keep its entry unavailable until a compatible release and its assets are published; enable it only after verifying the downloaded metadata and package. Package URLs and checksums are resolved from the actual release, not invented in the registry.
+DeepSeek is distributed from [`turanapp/deepseek-plugin`](https://github.com/turanapp/deepseek-plugin). Version [v0.2.0](https://github.com/turanapp/deepseek-plugin/releases/tag/v0.2.0) is available for Apple Silicon Macs. Its metadata, package size, SHA-256 and bundled manifest were verified before enabling the listing. Future entries must remain unavailable until the same checks pass. Package URLs and checksums are resolved from the actual release, not invented in the registry.
 
 Third-party plugins do not need a registry entry. Users add their repository URL directly in Turan and explicitly review installation and updates. The application checks stable releases every six hours while running and on manual request; it does not install updates automatically.
 
