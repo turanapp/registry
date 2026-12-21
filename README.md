@@ -27,3 +27,5 @@ python3 scripts/validate.py
 ```
 
 Checks are local, require only Python 3, and make no network requests. MIT licensed; see LICENSE.
+
+Homebrew is distributed from [`turanapp/brew-plugin`](https://github.com/turanapp/brew-plugin). Version [v0.1.0](https://github.com/turanapp/brew-plugin/releases/tag/v0.1.0) supports Apple Silicon Macs. Published ZIP size, SHA-256, executable permissions and bundled manifest were verified before enabling this listing. Homebrew must already be installed; the plugin links to brew.sh for manual setup.

@@ -7,6 +7,13 @@
       "description": "Chat with DeepSeek and translate text using your own API key.",
       "repository": "https://github.com/turanapp/deepseek-plugin",
       "available": true
+    },
+    {
+      "id": "turan.brew",
+      "name": "Homebrew",
+      "description": "Browse, install, upgrade and uninstall Homebrew formulae and casks. Requires Homebrew.",
+      "repository": "https://github.com/turanapp/brew-plugin",
+      "available": true
     }
   ]
 }
