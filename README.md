@@ -31,8 +31,8 @@ Checks are local, require only Python 3, and make no network requests. MIT licen
 Homebrew is distributed from [`turanapp/brew-plugin`](https://github.com/turanapp/brew-plugin). Version [v0.1.0](https://github.com/turanapp/brew-plugin/releases/tag/v0.1.0) supports Apple Silicon Macs. Published ZIP size, SHA-256, executable permissions and bundled manifest were verified before enabling this listing. Homebrew must already be installed; the plugin links to brew.sh for manual setup.
 
 
-Bitwarden's catalog entry reserves `turanapp/bitwarden-plugin` and remains
-unavailable. Source repository publication is pending approval. Installation also
+Bitwarden sources are published at [`turanapp/bitwarden-plugin`](https://github.com/turanapp/bitwarden-plugin).
+The catalog entry remains unavailable. Installation also
 requires the secure host changes in Turan development commit `2c61370`, which
 are absent from the published Turan v0.4.0 release. Do not enable this entry until
 the public source repository exists, a compatible Turan build is released, and
