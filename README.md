@@ -31,10 +31,14 @@ Checks are local, require only Python 3, and make no network requests. MIT licen
 Homebrew is distributed from [`turanapp/brew-plugin`](https://github.com/turanapp/brew-plugin). Version [v0.1.0](https://github.com/turanapp/brew-plugin/releases/tag/v0.1.0) supports Apple Silicon Macs. Published ZIP size, SHA-256, executable permissions and bundled manifest were verified before enabling this listing. Homebrew must already be installed; the plugin links to brew.sh for manual setup.
 
 
-Bitwarden sources are published at [`turanapp/bitwarden-plugin`](https://github.com/turanapp/bitwarden-plugin).
-The catalog entry remains unavailable. Installation also
-requires the secure host changes in Turan development commit `2c61370`, which
-are absent from the published Turan v0.4.0 release. Do not enable this entry until
-the public source repository exists, a compatible Turan build is released, and
-the plugin's stable release metadata and packages have passed the verification
-steps above.
+Bitwarden is distributed from [`turanapp/bitwarden-plugin`](https://github.com/turanapp/bitwarden-plugin).
+Version [v0.4.1](https://github.com/turanapp/bitwarden-plugin/releases/tag/v0.4.1)
+is available for Apple Silicon Macs and requires
+[Turan v0.5.0 or later](https://github.com/turanapp/turan/releases/tag/v0.5.0), plus
+the official Bitwarden CLI. The native Rust package has no Python dependency.
+The published ZIP was downloaded and verified for manifest identity/version,
+size, SHA-256, executable permissions, Developer ID signature and native setup
+protocol before this listing was enabled. Both the Turan app and Bitwarden plugin
+release artifacts were accepted by Apple notarization. No Intel package is
+advertised in this release. The plugin provides manual setup guidance if the CLI
+or its required Node.js runtime is missing.
