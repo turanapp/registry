@@ -32,13 +32,16 @@ Homebrew is distributed from [`turanapp/brew-plugin`](https://github.com/turanap
 
 
 Bitwarden is distributed from [`turanapp/bitwarden-plugin`](https://github.com/turanapp/bitwarden-plugin).
-Version [v0.4.1](https://github.com/turanapp/bitwarden-plugin/releases/tag/v0.4.1)
+Version [v0.5.0](https://github.com/turanapp/bitwarden-plugin/releases/tag/v0.5.0)
 is available for Apple Silicon Macs and requires
-[Turan v0.5.0 or later](https://github.com/turanapp/turan/releases/tag/v0.5.0), plus
-the official Bitwarden CLI. The native Rust package has no Python dependency.
+[Turan v0.6.0 or later](https://github.com/turanapp/turan/releases/tag/v0.6.0).
+It connects directly to the Bitwarden client API without a CLI, Node.js or Python
+runtime. Remembered-device MFA tokens are scoped in native macOS Keychain; vault
+keys/access tokens remain in revocable native memory. See the plugin README for
+supported encryption/authentication formats and policy restrictions.
+
 The published ZIP was downloaded and verified for manifest identity/version,
-size, SHA-256, executable permissions, Developer ID signature and native setup
-protocol before this listing was enabled. Both the Turan app and Bitwarden plugin
-release artifacts were accepted by Apple notarization. No Intel package is
-advertised in this release. The plugin provides manual setup guidance if the CLI
-or its required Node.js runtime is missing.
+size, SHA-256, executable permissions, Developer ID signature and native
+locked/discovery protocol before this catalog update. Both Turan and Bitwarden
+artifacts were accepted by Apple notarization. No Intel package is advertised.
+Upgrade Turan before updating Bitwarden.

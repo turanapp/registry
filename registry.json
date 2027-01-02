@@ -18,7 +18,7 @@
     {
       "id": "turan.bitwarden",
       "name": "Bitwarden",
-      "description": "Search, view, create, edit and trash personal password logins. Requires Turan 0.5.0+ and the official Bitwarden CLI.",
+      "description": "Search, view, create, edit and trash personal password logins through the Bitwarden client API. Requires Turan 0.6.0+; no CLI needed.",
       "repository": "https://github.com/turanapp/bitwarden-plugin",
       "available": true
     }
