@@ -45,3 +45,19 @@ size, SHA-256, executable permissions, Developer ID signature and native
 locked/discovery protocol before this catalog update. Both Turan and Bitwarden
 artifacts were accepted by Apple notarization. No Intel package is advertised.
 Upgrade Turan before updating Bitwarden.
+
+
+Parallels is distributed from [`turanapp/parallels-plugin`](https://github.com/turanapp/parallels-plugin).
+Version [v0.1.0](https://github.com/turanapp/parallels-plugin/releases/tag/v0.1.0)
+supports Apple Silicon Macs and requires [Turan 0.7.0 or later](https://github.com/turanapp/turan/releases/tag/v0.7.0).
+Enable Parallels Tools and “Share Windows applications with Mac.” Only applications
+already shared with macOS appear in ordinary launcher search. Discovery does not
+start a VM; selecting an application delegates opening to Parallels. No Python or
+prlctl dependency is required.
+
+The published ZIP was downloaded and verified for exact manifest, identity/version,
+size, SHA-256, executable permissions, native architecture, Developer ID signature
+and missing-installation protocol before enabling this listing. Apple accepted
+notarization of both the plugin ZIP and Turan DMG. Synthetic shared-application and
+host protocol tests passed; real Windows application launching remains unverified
+because a Parallels installation was unavailable. No Intel package is advertised.
